@@ -1,0 +1,177 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: #2c3e50;
+}
+
+.description {
+    margin-bottom: 30px;
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Card Design */
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+input[type="file"] {
+    width: 100%;
+    padding: 8px;
+    background: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    box-sizing: border-box; 
+}
+
+/* Password Input & Toggle */
+.password-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+input[type="password"], input[type="text"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+input[type="password"]:focus, input[type="text"]:focus {
+    outline: none;
+    border-color: #3498db;
+}
+
+#togglePassword {
+    padding: 0 15px;
+    background: #ecf0f1;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+    color: #555;
+    transition: background 0.2s;
+}
+
+#togglePassword:hover {
+    background: #d5dbdb;
+}
+
+/* Action Buttons */
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.encrypt {
+    background-color: #27ae60;
+    color: white;
+}
+
+.decrypt {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Status Message */
+.status-box {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-left: 5px solid #bdc3c7;
+    font-size: 14px;
+    color: #555;
+    word-break: break-word; /* Prevents long filenames from breaking layout */
+}
+
+/* Utilities for status colors */
+.status-success {
+    border-left-color: #27ae60 !important;
+    background: #eafaf1 !important;
+    color: #1e8449 !important;
+}
+
+.status-error {
+    border-left-color: #e74c3c !important;
+    background: #fadbd8 !important;
+    color: #c0392b !important;
+}
+
+.status-process {
+    border-left-color: #3498db !important;
+    background: #ebf5fb !important;
+    color: #2874a6 !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .card {
+        padding: 20px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+}

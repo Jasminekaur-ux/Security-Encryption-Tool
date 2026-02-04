@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure File Encryption Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Secure File Encryption Tool</h1>
+        <p class="description">
+            Encrypt or decrypt your files locally in your browser using a password.
+            <br>Your data never leaves your device.
+        </p>
+
+        <div class="card">
+            <div class="form-group">
+                <label for="fileInput">Select File:</label>
+                <input type="file" id="fileInput">
+            </div>
+
+            <div class="form-group">
+                <label for="passwordInput">Password:</label>
+                <div class="password-wrapper">
+                    <input type="password" id="passwordInput" placeholder="Enter a secure password">
+                    <button id="togglePassword" type="button">Show</button>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button id="encryptBtn" class="btn encrypt">Encrypt File</button>
+                <button id="decryptBtn" class="btn decrypt">Decrypt File</button>
+            </div>
+
+            <div id="status" class="status-box">Status: Waiting for input...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
